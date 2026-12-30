@@ -4,6 +4,8 @@ A skill that makes AI look for eight common mistakes in a relief valve (PSV) siz
 
 It is one text file, [SKILL.md](SKILL.md). It names no company, and its only plant figures are already published in the paper.
 
+<img src="psv-mistakes.gif" width="640" alt="Best skill for 2027 is skill.md. The picture shows what SKILL.md is, how to add it to Microsoft Copilot and Claude, how to ask AI to check PSV-001, what AI found on a made-up valve, and how a small and a large AI did with and without the file.">
+
 ## What it looks for
 
 1. Pressure drop checked for one case only
